@@ -1,0 +1,6 @@
+project_root: .
+model:
+  min_games: 10
+  rolling_window: 5
+  elo_k: 20.0
+  elo_home_advantage: 65.0
